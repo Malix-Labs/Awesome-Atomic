@@ -60,6 +60,7 @@ The Future is Now™, try one of these today!
 		- [Development on Fedora Silverblue and Fedora Kinoite](https://tim.siosm.fr/blog/2021/12/10/fedora-kinoite-silverblue-dev-guide/#development-using-flatpak)
 		- [Setting yourself up for success before trying Fedora Silverblue](https://www.ypsidanger.com/setting-yourself-up-for-success-before-moving-to-fedora-silverblue/)
 		- [Day-to-day differences between Fedora Silverblue and Ubuntu](https://www.ypsidanger.com/day-to-day-advantages-of-fedora-silverblue/)
+		- [Bazzite: the Steam Deck experience, on hardware Valve never shipped](https://www.grep.tips/articles/bazzite-steamos-any-pc) - How the Bazzite Fedora Atomic image boots to Steam Gaming Mode, how image-based updates keep the previous version for rollback, and its known gaps (anti-cheat games, NVK on Nvidia)
 - openSUSE Atomic
 	- [openSUSE Kalpa](https://en.opensuse.org/Portal:Kalpa) - An atomic variant of openSUSE with the KDE Plasma desktop environment, featuring containers with Distrobox.
 	- [openSUSE Aeon](https://aeondesktop.org) - An atomic variant of openSUSE with the GNOME desktop environment, featuring containers with Distrobox.
