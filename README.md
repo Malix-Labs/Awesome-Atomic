@@ -82,6 +82,7 @@ The Future is Now™, try one of these today!
 - [Kairos](https://github.com/kairos-io/kairos) - The immutable Linux meta-distribution for edge Kubernetes.
 - [ChimeraOS](https://chimeraos.org/) - A Steam Big Picture based couch gaming OS utilizing [frzr](https://github.com/ChimeraOS/frzr)
 - [Arkane Linux](https://arkanelinux.org/) - Arch based immutable distro which uses [Arkdep](https://github.com/arkanelinux/arkdep)
+- [AppMageOS](https://os.appmage.online/) - An Arch-based image-based distribution with a read-only EROFS root and signed A/B updates, a web-drawn Wayland desktop on Wayfire, Android and Windows apps in sandboxed Boxes, and an optional assistant that asks before it acts
 
 ## Tools
 
